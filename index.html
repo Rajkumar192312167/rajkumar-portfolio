@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajkumar R B | Portfolio</title>
+
+<style>
+:root {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --card: rgba(255,255,255,0.05);
+    --accent: #38bdf8;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* NAV */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+}
+
+nav a {
+    margin: 0 15px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero span {
+    color: var(--accent);
+}
+
+/* SECTION */
+section {
+    padding: 60px 10%;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* SKILLS */
+.skill {
+    margin: 15px 0;
+}
+
+.bar {
+    height: 8px;
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+.fill {
+    height: 100%;
+    background: var(--accent);
+}
+
+/* TAGS */
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #1e293b;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Rajkumar</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#dsa">DSA</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Rajkumar R B</span></h1>
+    <p>DSA Enthusiast | Java Developer | C Programmer | Future Full Stack Developer</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an ECE student with strong problem-solving skills in Data Structures and Algorithms.
+        I primarily code in Java and C, and I am currently expanding into Python and Web Development.
+        I enjoy solving complex problems and building efficient solutions.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <h3>Languages</h3>
+    <div class="skill">Java<div class="bar"><div class="fill" style="width: 90%"></div></div></div>
+    <div class="skill">C<div class="bar"><div class="fill" style="width: 85%"></div></div></div>
+    <div class="skill">Python<div class="bar"><div class="fill" style="width: 60%"></div></div></div>
+
+    <h3>Core Skills</h3>
+    <span class="tag">Data Structures</span>
+    <span class="tag">Algorithms</span>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">OOP</span>
+</section>
+
+<section id="dsa">
+    <h2>DSA Profile</h2>
+
+    <div class="card">
+        <p>✔ Strong understanding of:</p>
+        <ul>
+            <li>Arrays & Strings</li>
+            <li>Linked Lists</li>
+            <li>Stacks & Queues</li>
+            <li>Trees & Graphs</li>
+            <li>Recursion & Backtracking</li>
+            <li>Sorting & Searching</li>
+        </ul>
+
+        <p>✔ Practicing regularly on coding platforms</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Traffic Generator</h3>
+            <p>Python-based network traffic simulator with performance metrics.</p>
+            <span class="tag">Python</span>
+            <span class="tag">Networking</span>
+        </div>
+
+        <div class="card">
+            <h3>DSA Practice Repository</h3>
+            <p>Collection of solved problems in Java and C.</p>
+            <span class="tag">Java</span>
+            <span class="tag">DSA</span>
+        </div>
+
+        <div class="card">
+            <h3>Network Topology Simulation</h3>
+            <p>Implemented star, mesh, and linear networks in Packet Tracer.</p>
+            <span class="tag">Networking</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your-email@gmail.com</p>
+    <p>GitHub: github.com/Rajkumar192312167</p>
+</section>
+
+<footer>
+    <p>© 2026 Rajkumar</p>
+</footer>
+
+</body>
+</html>
